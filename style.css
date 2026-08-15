@@ -1,0 +1,248 @@
+/* ================= BASIC ================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f75707;
+    color: white;
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #e6790b;
+}
+
+header h1 {
+    color: #2e011e;
+}
+
+header p {
+    color: rgb(1, 0, 12);
+}
+
+
+/* ================= NAVIGATION ================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    background-color: #3B1118;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ff0000;
+}
+
+
+/* ================= SECTIONS ================= */
+
+section {
+    margin: 30px;
+    padding: 40px;
+    background-color: #1e1e24;
+    text-align: center;
+    border-radius: 10px;
+}
+
+section h2 {
+   color: #ff0000;
+}
+
+
+/* ================= HOME ================= */
+
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 60px;
+}
+
+.home-text {
+    width: 50%;
+}
+
+.home-text h2 {
+   color: #1e1e24;
+}
+
+.home-text h1 {
+    font-size: 35px;
+}
+
+
+/* ================= PROFILE PHOTO ================= */
+
+.home-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid  #ff0000;
+}
+
+
+/* ================= BUTTON ================= */
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 15px;
+    background-color: #ff0000;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: white;
+}
+
+
+/* ================= SKILLS ================= */
+
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skills div {
+    padding: 15px 25px;
+    background-color:   #3B1118;
+    border-radius: 5px;
+}
+
+
+/* ================= PROJECTS ================= */
+
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project {
+    width: 250px;
+    padding: 20px;
+    background-color: #3B1118;
+    border-radius: 8px;
+}
+
+.project h3 {
+    color: #ff0000;
+}
+
+
+/* ================= SERVICES ================= */
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.services div {
+    width: 250px;
+    padding: 20px;
+    background-color:  #3B1118;
+    border-radius: 8px;
+}
+
+.services h3 {
+    color: #ff0000;
+}
+
+
+/* ================= RESUME ================= */
+
+.resume-box {
+    background-color:  #3B1118;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.resume-box h3 {
+    color: #ff0000;
+}
+
+.download {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 15px 5px;
+    color: white;
+    border: 1px solid  #ff0000;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.download:hover {
+    background-color:  #ff0000;
+    color: black;
+}
+
+
+/* ================= EXPERIENCE ================= */
+
+.experience-box {
+    background-color:   #3B1118;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.experience-box h3 {
+    color: #ff0000;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.contact-box div {
+    width: 200px;
+    padding: 20px;
+    background-color:  #3B1118;
+    border-radius: 8px;
+}
+
+.contact-box h3 {
+    color: #ff0000; 
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ef7136;
+    color:  #3B1118;
+    
+    
+}
